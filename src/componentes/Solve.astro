@@ -1,0 +1,15 @@
+---
+const { t, completo } = Astro.props;
+const Nome = completo ? 'h2' : 'h3';
+---
+<ol class="solve">
+  {t.solve.map((e) => (
+    <li>
+      <Nome><span class="letra" aria-hidden="true">{e.letra}</span>{e.nome}</Nome>
+      <div>
+        <p>{e.texto}</p>
+        {completo && <p class="entrega"><strong>{t.metodologia.recebe}</strong>{' '}{e.entrega}</p>}
+      </div>
+    </li>
+  ))}
+</ol>

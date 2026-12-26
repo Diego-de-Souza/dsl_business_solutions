@@ -1,0 +1,21 @@
+---
+import Titulo from '../componentes/Titulo.astro';
+import Chamada from '../componentes/Chamada.astro';
+const { t, lang } = Astro.props;
+const s = t.sobre;
+---
+<section class="topo" data-cena="topo">
+  <Titulo como="h1" linhas={s.titulo} />
+  <p class="lide">{s.texto}</p>
+</section>
+<div class="folha">
+  <section class="bloco historia">
+    <h2>{s.historia.titulo}</h2>
+    <div>{s.historia.paragrafos.map((p) => <p>{p}</p>)}</div>
+  </section>
+  <section class="bloco">
+    <h2>{s.principios.titulo}</h2>
+    <dl class="pares">{s.principios.itens.map((p) => <div><dt>{p.nome}</dt><dd>{p.texto}</dd></div>)}</dl>
+  </section>
+</div>
+<Chamada t={t} lang={lang} />

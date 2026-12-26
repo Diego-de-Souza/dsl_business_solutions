@@ -1,0 +1,13 @@
+---
+import Titulo from './Titulo.astro';
+import { link } from '../scripts/conteudo.js';
+const { t, lang } = Astro.props;
+const f = t.inicio.final;
+---
+<section class="final" data-cena="final">
+  <div>
+    <Titulo linhas={f.titulo} />
+    <p class="lide">{f.texto}</p>
+    <a class="botao" href={link(lang, 'contato')}>{t.interface.chamada}</a>
+  </div>
+</section>

@@ -1,0 +1,5 @@
+---
+// Título em linhas: cada linha sobe por trás de uma máscara (só CSS). O leitor de tela lê a frase inteira.
+const { linhas, como: Tag = 'h2', ...resto } = Astro.props;
+---
+<Tag class="linhas" {...resto}>{linhas.map((l) => <><span><span>{l}</span></span>{' '}</>)}</Tag>

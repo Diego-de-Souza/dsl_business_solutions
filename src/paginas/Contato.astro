@@ -1,0 +1,40 @@
+---
+import Titulo from '../componentes/Titulo.astro';
+import config from '../config.json';
+import { whatsapp } from '../scripts/conteudo.js';
+const { t, lang } = Astro.props;
+const c = t.contato;
+const f = c.campos;
+const { url, chave } = config.formulario;
+const zap = whatsapp(lang);
+---
+<section class="topo" data-cena="topo">
+  <Titulo como="h1" linhas={c.titulo} />
+  <p class="lide">{c.texto}</p>
+  {zap && <a class="botao contorno" href={zap}>{c.whatsapp.botao}</a>}
+</section>
+<section class="folha bloco">
+  {!chave && <p class="nota">{c.teste}</p>}
+  <form class="contato" id="contato" method="post" action={chave ? url : undefined} data-erro={c.erro} data-sucesso={c.sucesso} data-teste={c.teste} data-enviando={c.enviando}>
+    {chave && <input type="hidden" name="access_key" value={chave} />}
+    <input type="hidden" name="from_name" value="Site DSL" />
+    <input type="hidden" name="subject" value={c.assunto} />
+    <p class="mel" aria-hidden="true"><label>Não preencha<input name="botcheck" tabindex="-1" autocomplete="off" /></label></p>
+    <p><label for="nome">{f.nome}</label><input id="nome" name="nome" required maxlength="120" autocomplete="name" /></p>
+    <p><label for="meio">{f.contato}</label><input id="meio" name="contato" required maxlength="160" autocomplete="email" /></p>
+    <p><label for="empresa">{f.empresa}</label><input id="empresa" name="empresa" required maxlength="160" autocomplete="organization" /></p>
+    <p><label for="segmento">{f.segmento}</label>
+      <select id="segmento" name="segmento" required>
+        <option value="">{f.escolha}</option>
+        {t.segmentos.map((s) => <option>{s.nome}</option>)}
+        <option>{f.outro}</option>
+      </select></p>
+    <p class="largo"><label for="problema">{f.problema}</label><textarea id="problema" name="problema" rows="3" required maxlength="2000"></textarea></p>
+    <p class="largo"><label for="processo">{f.processo} <small>({c.opcional})</small></label><textarea id="processo" name="processo_atual" rows="3" maxlength="2000"></textarea></p>
+    <p><label for="sistemas">{f.sistemas} <small>({c.opcional})</small></label><textarea id="sistemas" name="sistemas" rows="2" maxlength="600" aria-describedby="aj-sistemas"></textarea><small id="aj-sistemas">{c.ajuda.sistemas}</small></p>
+    <p><label for="resultado">{f.resultado} <small>({c.opcional})</small></label><textarea id="resultado" name="resultado" rows="2" maxlength="600"></textarea></p>
+    <p class="largo privacidade">{c.privacidade}</p>
+    <div class="largo"><button class="botao" type="submit">{c.enviar}</button><p class="situacao" role="status"></p></div>
+  </form>
+</section>
+<script src="../scripts/contato.js"></script>

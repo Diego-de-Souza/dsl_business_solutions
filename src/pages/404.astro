@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { idiomas, link } from '../scripts/conteudo.js';
+const t = idiomas.pt;
+---
+<Base lang="pt" titulo={t.erro404.titulo}>
+  <section class="topo" data-cena="solto">
+    <h1>{t.erro404.titulo}</h1>
+    <p class="lide">{t.erro404.texto}</p>
+    <a class="botao" href={link('pt', 'inicio')}>{t.erro404.voltar}</a>
+  </section>
+</Base>

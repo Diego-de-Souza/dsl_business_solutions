@@ -1,0 +1,34 @@
+# Site da DSL
+
+Site estático em Astro. Precisa de Node 22 ou mais novo.
+
+```
+npm install
+npm run dev       # abre em http://localhost:4321/pt/
+npm test          # testa as regras da demonstração
+npm run build     # gera a pasta dist/, que é o que vai para a hospedagem
+```
+
+## Antes de publicar
+
+Preencha `src/config.json` e rode `npm run build` de novo:
+
+- `dominio`: endereço completo, como `https://exemplo.com.br`. Liga os links canônicos e a imagem de compartilhamento.
+- `formulario.chave`: chave do Web3Forms. Crie em https://web3forms.com/#start com o e-mail que vai receber os pedidos; a chave chega nesse e-mail. Enquanto estiver vazia, a página de contato avisa que o envio não está ligado.
+- `whatsapp`: só números, com 55 e DDD.
+- `email`: opcional. Se preenchido, aparece escrito no rodapé.
+
+A chave é pública e fica visível no site. Não coloque senhas nesse arquivo.
+
+Se trocar de serviço de formulário, mude `formulario.url` e também o endereço em `public/_headers`.
+
+## Onde mexer
+
+- Textos: `src/conteudo/pt.json`. Nenhum texto fica no código.
+- Novo idioma: copie `pt.json` para `en.json`, `de.json` ou `es.json` e traduza, mantendo `id` e os nomes dos campos. As páginas `/en/` e o seletor de idioma aparecem sozinhos.
+- Cores, fontes e tamanhos: início de `src/estilos/global.css`.
+- Animação do símbolo: `src/scripts/nexo.js`. Cada seção com `data-cena` aponta para uma pose em `cenas`.
+
+## Hospedagem
+
+`public/_headers` traz os cabeçalhos de segurança no formato do Cloudflare Pages e do Netlify. Em outra hospedagem, configure os mesmos cabeçalhos no servidor.

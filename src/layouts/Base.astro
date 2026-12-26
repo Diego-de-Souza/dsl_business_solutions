@@ -1,0 +1,86 @@
+---
+import '@fontsource-variable/ibm-plex-sans/wght.css';
+import '../estilos/global.css';
+import config from '../config.json';
+import { idiomas, link, whatsapp } from '../scripts/conteudo.js';
+
+const { lang, id, titulo, descricao } = Astro.props;
+const t = idiomas[lang];
+const i = t.interface;
+const tituloPagina = id === 'inicio' ? titulo : `${titulo} | DSL`;
+const menu = Object.keys(t.paginas).filter((p) => p !== 'inicio' && p !== 'contato');
+const outros = Object.keys(idiomas).length > 1 ? Object.entries(idiomas) : [];
+const absoluto = (caminho) => new URL(caminho, Astro.site).href;
+---
+<!doctype html>
+<html lang={t.idioma.codigo}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloPagina}</title>
+    {descricao && <meta name="description" content={descricao} />}
+    <meta name="theme-color" content="#101C2A" />
+    <meta property="og:title" content={tituloPagina} />
+    {descricao && <meta property="og:description" content={descricao} />}
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {id && Astro.site && (
+      <>
+        <link rel="canonical" href={absoluto(link(lang, id))} />
+        <meta property="og:image" content={absoluto('/compartilhar.png')} />
+        {outros.map(([l, c]) => <link rel="alternate" hreflang={c.idioma.codigo} href={absoluto(link(l, id))} />)}
+      </>
+    )}
+    {!id && <meta name="robots" content="noindex" />}
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">{i.pular}</a>
+    <div class="palco" aria-hidden="true"><canvas id="nexo"></canvas></div>
+
+    <header class="cabecalho">
+      <a class="logo" href={link(lang, 'inicio')} aria-label={`${t.marca}, ${t.paginas.inicio.menu}`}>
+        <img src="/logo-curto.svg" width="123" height="58" alt="" />
+      </a>
+      <details class="menu">
+        <summary>{i.menu}</summary>
+        <nav aria-label={i.navegacao}>
+          {menu.map((p) => (
+            <a href={link(lang, p)} aria-current={p === id ? 'page' : undefined}>{t.paginas[p].menu}</a>
+          ))}
+          <a class="botao" href={link(lang, 'contato')} aria-current={id === 'contato' ? 'page' : undefined}>{i.chamadaCurta}</a>
+        </nav>
+      </details>
+      {outros.length > 0 && (
+        <nav class="idiomas" aria-label={i.idiomas}>
+          {outros.map(([l, c]) => (
+            <a href={link(l, id ?? 'inicio')} lang={c.idioma.codigo} aria-label={c.idioma.nome} aria-current={l === lang ? 'true' : undefined}>{l.toUpperCase()}</a>
+          ))}
+        </nav>
+      )}
+    </header>
+
+    <main id="conteudo" tabindex="-1"><slot /></main>
+
+    <footer class="rodape">
+      <div>
+        <img src="/logo.svg" width="325" height="100" alt={t.marca} loading="lazy" />
+        <p>{i.rodape}</p>
+      </div>
+      <nav aria-label={i.menu}>
+        {[...menu, 'contato'].map((p) => <a href={link(lang, p)}>{t.paginas[p].menu}</a>)}
+      </nav>
+      {(config.email || config.whatsapp) && (
+        <address>
+          {config.email && <a href={`mailto:${config.email}`}>{config.email}</a>}
+          {config.whatsapp && <a href={whatsapp(lang)}>WhatsApp</a>}
+        </address>
+      )}
+      <p class="direitos">© {new Date().getFullYear()} {t.marca}</p>
+    </footer>
+
+    <button class="pausa" type="button" hidden data-pausar={i.pausar} data-retomar={i.retomar} aria-label={i.pausar}>
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path class="ico-pausa" d="M4 2h3v12H4zM9 2h3v12H9z" /><path class="ico-toca" d="M4 2l10 6-10 6z" /></svg>
+    </button>
+    <script src="../scripts/nexo.js"></script>
+  </body>
+</html>
