@@ -31,4 +31,4 @@ Se trocar de serviço de formulário, mude `formulario.url` e também o endereç
 
 ## Hospedagem
 
-`public/_headers` traz os cabeçalhos de segurança no formato do Cloudflare Pages e do Netlify. Em outra hospedagem, configure os mesmos cabeçalhos no servidor.
+`public/_headers` traz os cabeçalhos de segurança no formato da Cloudflare e do Netlify. `wrangler.jsonc` diz à Cloudflare para publicar a pasta `dist`; o `name` dele precisa ser igual ao nome do projeto no painel. Em outra hospedagem, configure os mesmos cabeçalhos no servidor.
