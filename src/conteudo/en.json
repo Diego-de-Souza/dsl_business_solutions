@@ -1,0 +1,203 @@
+{
+  "idioma": { "codigo": "en", "nome": "English" },
+  "marca": "DSL Engineering Business Solutions",
+  "assinatura": "Technology that transforms operations.",
+  "interface": {
+    "pular": "Skip to content",
+    "menu": "Menu",
+    "navegacao": "Main",
+    "idiomas": "Language",
+    "pausar": "Pause motion",
+    "retomar": "Resume motion",
+    "chamada": "Request a technology assessment",
+    "chamadaCurta": "Request an assessment",
+    "rodape": "Software engineering and business solutions."
+  },
+  "paginas": {
+    "inicio": { "slug": "", "menu": "Home", "titulo": "DSL Engineering Business Solutions: technology that transforms operations", "descricao": "Process automation, applied artificial intelligence and software engineering for companies that want to run with less manual work." },
+    "solucoes": { "slug": "solutions", "menu": "Solutions", "titulo": "Solutions", "descricao": "Process automation, artificial intelligence applied to business, and software engineering and integration." },
+    "especialidades": { "slug": "industries", "menu": "Industries", "titulo": "Industries", "descricao": "Problems and solutions for healthcare, professional services, retail, real estate, and manufacturing and logistics." },
+    "demonstracoes": { "slug": "demos", "menu": "Demos", "titulo": "Demos", "descricao": "Try automatic request triage right in your browser." },
+    "metodologia": { "slug": "methodology", "menu": "Methodology", "titulo": "The SOLVE methodology", "descricao": "The five stages of a DSL project, from the first conversation to ongoing support." },
+    "sobre": { "slug": "about", "menu": "About", "titulo": "About", "descricao": "Who DSL is, where the name comes from and the principles behind every project." },
+    "contato": { "slug": "contact", "menu": "Contact", "titulo": "Request a technology assessment", "descricao": "Tell us how your operation works today and what needs to change." }
+  },
+  "inicio": {
+    "titulo": ["Technology that", "transforms", "operations."],
+    "texto": "DSL learns how your company works, finds what is slowing it down and builds the solution: automation, artificial intelligence and custom software.",
+    "secundaria": "See a demo",
+    "problemas": {
+      "titulo": ["When systems don't talk,", "people fill the gap."],
+      "itens": [
+        { "hoje": "The same data is typed into two systems.", "depois": "ERP, CRM and internal systems exchange the information on their own." },
+        { "hoje": "Orders arrive by email, phone and WhatsApp.", "depois": "Every request enters a single flow, with an owner and a deadline." },
+        { "hoje": "Everything is tracked in a spreadsheet.", "depois": "A dashboard shows what is stuck and who has it." },
+        { "hoje": "Documents wait for someone to open and sort them.", "depois": "Each document is read, classified and routed as it arrives." }
+      ]
+    },
+    "servicos": { "titulo": "Three areas, one system.", "ver": "Explore this area" },
+    "metodo": { "titulo": ["Every project follows", "five stages."], "ver": "See how we work" },
+    "segmentos": { "titulo": ["Every industry gets stuck", "in a different place."], "texto": "Choose yours to see the problems we solve there." },
+    "final": { "titulo": ["Where does your operation", "get stuck today?"], "texto": "The first conversation is short and free. You describe the problem and we tell you whether an assessment is worth it." }
+  },
+  "servicos": [
+    {
+      "id": "automacao",
+      "nome": "Process automation",
+      "resumo": "We connect systems and departments to eliminate repetitive tasks and rework. This is our main service.",
+      "quando": "It makes sense when your team copies data, chases replies and checks spreadsheets every day.",
+      "itens": ["Administrative processes", "Integration between ERP, CRM and internal systems", "Repetitive tasks", "Process orchestration across departments", "Automatic notifications and events", "Document processing and classification", "Platform and API integration"]
+    },
+    {
+      "id": "inteligencia-artificial",
+      "nome": "Applied artificial intelligence",
+      "resumo": "We use AI where it brings a gain you can measure. When a simple rule does the job, we use the rule.",
+      "quando": "It makes sense when information arrives as free text, documents or conversations, and fixed rules can't keep up.",
+      "itens": ["Intelligent agents", "Automated customer service", "Internal assistants", "Customer service on WhatsApp", "Document extraction and classification", "Integration with language models", "Search across documents and internal databases"]
+    },
+    {
+      "id": "engenharia",
+      "nome": "Software engineering and integration",
+      "resumo": "We build what you can't buy off the shelf and connect what was never designed to work together.",
+      "quando": "It makes sense when your current system holds the business back or no product on the market fits the process.",
+      "itens": ["Custom systems", "APIs and microservices", "Business portals", "Application modernization", "Integration with legacy systems", "Admin dashboards", "Internal platforms"]
+    }
+  ],
+  "solucoes": {
+    "titulo": ["The problem first.", "Then the technology."],
+    "texto": "We work in three areas that combine according to what your operation needs.",
+    "inclui": "What we do",
+    "principios": {
+      "titulo": "What comes with every project",
+      "itens": [
+        { "nome": "Security by design", "texto": "Access control and data protection are part of the architecture, before any code is written." },
+        { "nome": "Documented integrations", "texto": "You receive the technical documentation of what was built." },
+        { "nome": "Monitoring", "texto": "You can see what ran, what failed and why." },
+        { "nome": "The right size", "texto": "The architecture respects your budget and the complexity of your case." }
+      ]
+    }
+  },
+  "segmentos": [
+    {
+      "id": "saude", "nome": "Healthcare", "destaque": true,
+      "publico": "Clinics, medical centers, laboratories and diagnostics companies.",
+      "problemas": ["Disorganized patient service", "Manual scheduling", "Poor communication between departments", "Systems that aren't integrated", "Requests nobody follows up"],
+      "solucoes": ["Service and scheduling automation", "System integrations", "Client portals", "Automatic notifications", "Internal assistants"],
+      "nota": "Health data is sensitive. That is why compliance with the LGPD, Brazil's data protection law, along with access control and a record of data processing, is part of the project from the first stage."
+    },
+    {
+      "id": "servicos-profissionais", "nome": "Professional services", "destaque": true,
+      "publico": "Accounting firms, consultancies, offices and service providers.",
+      "problemas": ["Documents arriving in disarray", "Requests coming through different channels", "Repetitive tasks", "Tracking by spreadsheet", "Lack of follow-up"],
+      "solucoes": ["Client portals", "Document intake and classification", "Request tracking", "Task automation", "Notifications and deadline control"],
+      "nota": "Document intake is often a good starting point: the rules are clear and results show quickly."
+    },
+    { "id": "comercio", "nome": "Retail and e-commerce", "publico": "Stores, distributors and online retail operations.", "resumo": "Manual orders and mismatched stock give way to marketplaces integrated with the ERP, synchronized inventory and delivery updates." },
+    { "id": "imobiliario", "nome": "Real estate", "publico": "Agencies, property managers and broker teams.", "resumo": "Leads that went unanswered are qualified, assigned and followed up, with scheduled viewings and an integrated CRM." },
+    { "id": "industria-logistica", "nome": "Manufacturing and logistics", "publico": "Small manufacturers, distributors and carriers.", "resumo": "Manual tracking and duplicate data give way to integrated operational systems, automated stock movements and performance dashboards." }
+  ],
+  "especialidades": {
+    "titulo": ["The problem changes", "with the industry."],
+    "texto": "See what usually gets stuck in each one and what we build to fix it.",
+    "problemas": "What usually gets stuck",
+    "solucoes": "What we build",
+    "outros": "We also work with"
+  },
+  "solve": [
+    { "letra": "S", "nome": "Scoping and discovery", "texto": "We learn about the business, its goals, its difficulties and how the work happens today.", "entrega": "A shared view of the problem and a recommendation to go ahead or not." },
+    { "letra": "O", "nome": "Observation and diagnosis", "texto": "We map activities, owners, systems in use, bottlenecks and opportunities.", "entrega": "A map of the current process, with bottlenecks ranked by impact." },
+    { "letra": "L", "nome": "Laying out the solution", "texto": "We define architecture, integrations, technologies, scope, costs and acceptance criteria.", "entrega": "A proposal with scope, itemized third-party costs and acceptance criteria." },
+    { "letra": "V", "nome": "Validation and implementation", "texto": "We develop, integrate and test with the people who will use it, until the results are validated.", "entrega": "The solution working, approved against the agreed criteria." },
+    { "letra": "E", "nome": "Evolution and support", "texto": "We deploy, document, monitor and point out what can still improve.", "entrega": "Documentation, monitoring and an improvement plan." }
+  ],
+  "metodologia": {
+    "titulo": ["Five stages,", "five deliverables."],
+    "texto": "The SOLVE method runs from the first conversation to ongoing support. Each stage ends with something concrete in your hands.",
+    "recebe": "What you receive",
+    "combinados": {
+      "titulo": "How we work together",
+      "itens": [
+        { "nome": "What is free", "texto": "The initial conversation, a short one, to understand the problem." },
+        { "nome": "What is paid", "texto": "In-depth assessments and technical specifications, because they are already engineering work." },
+        { "nome": "Payment", "texto": "A down payment before development and installments tied to delivery milestones." },
+        { "nome": "Scope changes", "texto": "Quoted separately, before any work is done." },
+        { "nome": "Third-party costs", "texto": "APIs, AI, WhatsApp and infrastructure are listed separately in the proposal." }
+      ]
+    }
+  },
+  "demonstracoes": {
+    "titulo": ["Write like a customer.", "Watch the flow work."],
+    "texto": "This triage reads the message, identifies the subject and routes it to the right department.",
+    "campo": "Incoming message",
+    "exemplosTitulo": "Or use an example",
+    "exemplos": [
+      "Good morning, I need to reschedule my appointment for tomorrow, it's urgent.",
+      "Please find attached the March invoice for closing.",
+      "My order hasn't arrived yet. When is the delivery?"
+    ],
+    "botao": "Process message",
+    "vazio": "Write a message to process.",
+    "etapas": ["Received", "Classified", "Routed", "Suggested reply"],
+    "recebida": "characters read",
+    "prioridade": { "alta": "high priority", "normal": "normal priority" },
+    "motivo": "Terms found:",
+    "semMotivo": "No known term. A person handles the triage.",
+    "aviso": "A simulation with simple rules that runs in your browser. Nothing is sent or stored. In a real project, the departments, rules and systems are your company's own.",
+    "regras": [
+      { "assunto": "Scheduling", "setor": "Front desk", "termos": ["appointment", "schedule", "reschedule", "booking", "book", "cancel", "exam", "visit", "viewing"], "resposta": "We have received your scheduling request. We will confirm the best time with you." },
+      { "assunto": "Document", "setor": "Administration", "termos": ["invoice", "attached", "attachment", "document", "contract", "receipt", "tax"], "resposta": "We have received your document. We will let you know once it has been checked." },
+      { "assunto": "Order and delivery", "setor": "Logistics", "termos": ["order", "delivery", "deadline", "tracking", "shipping", "stock", "exchange", "return"], "resposta": "We have received your question about the order. We will send you the delivery status shortly." },
+      { "assunto": "Sales inquiry", "setor": "Sales", "termos": ["quote", "proposal", "price", "pricing", "cost", "buy", "hire", "property"], "resposta": "Thank you for your interest. Our sales team will get in touch." }
+    ],
+    "geral": { "assunto": "Not identified", "setor": "Customer service", "resposta": "We have received your message. Someone on the team will reply." },
+    "urgencia": ["urgent", "urgently", "today", "now", "immediately", "late", "overdue"],
+    "proximas": { "titulo": "Coming next", "itens": ["A document received, classified and routed", "Integration between a CRM and an internal system", "An assistant that searches company documents"] }
+  },
+  "sobre": {
+    "titulo": ["Engineering for people", "who need it to work."],
+    "texto": "DSL Engineering Business Solutions is a software engineering company that solves operational problems.",
+    "historia": {
+      "titulo": "Where the name comes from",
+      "paragrafos": [
+        "DSL stands for De Souza Lima, the founder's surname. It is a family name on the door: whoever signs the project answers for it.",
+        "The company is small by choice. The person who hears your problem in the first conversation is the one who designs the architecture, develops and deploys. Specialists join when the project calls for them."
+      ]
+    },
+    "principios": {
+      "titulo": "What we believe",
+      "itens": [
+        { "nome": "The problem before the technology", "texto": "The tool is chosen after the process has been understood." },
+        { "nome": "AI only when needed", "texto": "If conventional automation is enough, that is what we will propose." },
+        { "nome": "Clear scope", "texto": "No project starts without a scope and acceptance criteria." },
+        { "nome": "Solutions that last", "texto": "We deliver systems that are documented, integrated and maintainable." }
+      ]
+    }
+  },
+  "contato": {
+    "titulo": ["Tell us how", "it works today."],
+    "texto": "The more concrete, the better the first conversation. You don't need technical terms.",
+    "campos": {
+      "nome": "Your name",
+      "contato": "Email or phone",
+      "empresa": "Company",
+      "segmento": "Industry",
+      "outro": "Other",
+      "escolha": "Select",
+      "problema": "What problem do you want to solve?",
+      "processo": "How does the process work today?",
+      "sistemas": "Which systems are involved?",
+      "resultado": "What result do you expect?"
+    },
+    "ajuda": { "sistemas": "For example: ERP, CRM, spreadsheets, WhatsApp." },
+    "opcional": "optional",
+    "privacidade": "We will use this data only to answer your request. It is sent through Web3Forms, a service that forwards the message to our email. You can ask us to delete it at any time on WhatsApp. Do not send patient data or other people's sensitive data.",
+    "enviar": "Send request",
+    "enviando": "Sending",
+    "sucesso": "Request sent. We will reply using the contact details you provided.",
+    "erro": "The request could not be sent. Your answers are still here. Try again or message us on WhatsApp.",
+    "teste": "Site under construction: this form is not sending yet. Please use WhatsApp for now.",
+    "assunto": "Pedido de diagnóstico (site em inglês)",
+    "whatsapp": { "botao": "Chat on WhatsApp", "novaAba": "opens in a new tab", "mensagem": "Hello! I found you through the DSL website and would like to talk about a problem in my operation." }
+  },
+  "erro404": { "titulo": "This page does not exist.", "texto": "The address may have changed. Go back to the home page to find what you need.", "voltar": "Go to the home page" }
+}

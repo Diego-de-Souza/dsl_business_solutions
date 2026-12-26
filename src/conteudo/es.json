@@ -1,0 +1,203 @@
+{
+  "idioma": { "codigo": "es", "nome": "Español" },
+  "marca": "DSL Engineering Business Solutions",
+  "assinatura": "Tecnología que transforma operaciones.",
+  "interface": {
+    "pular": "Saltar al contenido",
+    "menu": "Menú",
+    "navegacao": "Principal",
+    "idiomas": "Idioma",
+    "pausar": "Pausar movimiento",
+    "retomar": "Reanudar movimiento",
+    "chamada": "Solicitar diagnóstico tecnológico",
+    "chamadaCurta": "Solicitar diagnóstico",
+    "rodape": "Ingeniería de software y soluciones empresariales."
+  },
+  "paginas": {
+    "inicio": { "slug": "", "menu": "Inicio", "titulo": "DSL Engineering Business Solutions: tecnología que transforma operaciones", "descricao": "Automatización de procesos, inteligencia artificial aplicada e ingeniería de software para empresas que quieren operar con menos trabajo manual." },
+    "solucoes": { "slug": "soluciones", "menu": "Soluciones", "titulo": "Soluciones", "descricao": "Automatización de procesos, inteligencia artificial aplicada a los negocios e ingeniería de software e integración." },
+    "especialidades": { "slug": "especialidades", "menu": "Especialidades", "titulo": "Especialidades", "descricao": "Problemas y soluciones para salud, servicios profesionales, comercio, sector inmobiliario e industria y logística." },
+    "demonstracoes": { "slug": "demostraciones", "menu": "Demostraciones", "titulo": "Demostraciones", "descricao": "Pruebe una clasificación automática de solicitudes directamente en el navegador." },
+    "metodologia": { "slug": "metodologia", "menu": "Metodología", "titulo": "Metodología SOLVE", "descricao": "Las cinco etapas de un proyecto de DSL, desde la primera conversación hasta el acompañamiento." },
+    "sobre": { "slug": "nosotros", "menu": "Nosotros", "titulo": "Nosotros", "descricao": "Quién es DSL, de dónde viene el nombre y los principios que orientan cada proyecto." },
+    "contato": { "slug": "contacto", "menu": "Contacto", "titulo": "Solicitar diagnóstico tecnológico", "descricao": "Cuéntenos cómo funciona su operación hoy y qué necesita cambiar." }
+  },
+  "inicio": {
+    "titulo": ["Tecnología que", "transforma", "operaciones."],
+    "texto": "DSL entiende cómo trabaja su empresa, encuentra lo que la frena y construye la solución: automatización, inteligencia artificial y software a medida.",
+    "secundaria": "Ver una demostración",
+    "problemas": {
+      "titulo": ["Cuando los sistemas no se hablan,", "las personas hacen de puente."],
+      "itens": [
+        { "hoje": "El mismo dato se escribe en dos sistemas.", "depois": "ERP, CRM y sistemas internos intercambian la información por sí solos." },
+        { "hoje": "Los pedidos llegan por correo, teléfono y WhatsApp.", "depois": "Toda solicitud entra en un solo flujo, con responsable y plazo." },
+        { "hoje": "El control vive en una hoja de cálculo.", "depois": "Un panel muestra qué está detenido y quién lo tiene." },
+        { "hoje": "Los documentos esperan a que alguien los abra y los separe.", "depois": "Cada documento se lee, se clasifica y se deriva al llegar." }
+      ]
+    },
+    "servicos": { "titulo": "Tres frentes, un solo sistema.", "ver": "Conocer este frente" },
+    "metodo": { "titulo": ["Todo proyecto sigue", "cinco etapas."], "ver": "Entender la metodología" },
+    "segmentos": { "titulo": ["Cada sector se traba", "en un punto distinto."], "texto": "Elija el suyo para ver los problemas que resolvemos en él." },
+    "final": { "titulo": ["¿Dónde se traba hoy", "su operación?"], "texto": "La primera conversación es breve y gratuita. Usted cuenta el problema y nosotros le decimos si vale la pena un diagnóstico." }
+  },
+  "servicos": [
+    {
+      "id": "automacao",
+      "nome": "Automatización de procesos",
+      "resumo": "Conectamos sistemas y áreas para eliminar tareas repetitivas y trabajo duplicado. Es nuestro servicio principal.",
+      "quando": "Tiene sentido cuando el equipo copia datos, reclama respuestas y revisa hojas de cálculo todos los días.",
+      "itens": ["Procesos administrativos", "Integración entre ERP, CRM y sistemas internos", "Tareas repetitivas", "Orquestación de procesos entre áreas", "Notificaciones y eventos automáticos", "Procesamiento y clasificación de documentos", "Integración de plataformas y API"]
+    },
+    {
+      "id": "inteligencia-artificial",
+      "nome": "Inteligencia artificial aplicada",
+      "resumo": "Usamos IA donde aporta una mejora que se puede medir. Cuando una regla simple lo resuelve, usamos la regla.",
+      "quando": "Tiene sentido cuando la información llega en texto libre, documentos o conversaciones, y las reglas fijas no alcanzan.",
+      "itens": ["Agentes inteligentes", "Atención automatizada", "Asistentes internos", "Atención por WhatsApp", "Extracción y clasificación de documentos", "Integración con modelos de lenguaje", "Búsqueda en documentos y bases internas"]
+    },
+    {
+      "id": "engenharia",
+      "nome": "Ingeniería de software e integración",
+      "resumo": "Desarrollamos lo que no existe en el mercado y conectamos lo que no fue hecho para funcionar en conjunto.",
+      "quando": "Tiene sentido cuando el sistema actual limita el negocio o ningún producto del mercado se ajusta al proceso.",
+      "itens": ["Sistemas a medida", "API y microservicios", "Portales empresariales", "Modernización de aplicaciones", "Integración con sistemas heredados", "Paneles administrativos", "Plataformas internas"]
+    }
+  ],
+  "solucoes": {
+    "titulo": ["Primero el problema.", "Después la tecnología."],
+    "texto": "Trabajamos en tres frentes que se combinan según lo que su operación necesita.",
+    "inclui": "Qué hacemos",
+    "principios": {
+      "titulo": "Lo que acompaña a cada proyecto",
+      "itens": [
+        { "nome": "Seguridad desde el diseño", "texto": "El control de acceso y la protección de datos entran en la arquitectura, antes del código." },
+        { "nome": "Integraciones documentadas", "texto": "Usted recibe la documentación técnica de lo que se construyó." },
+        { "nome": "Monitoreo", "texto": "Se puede ver qué se ejecutó, qué falló y por qué." },
+        { "nome": "El tamaño justo", "texto": "La arquitectura respeta el presupuesto y la complejidad de su caso." }
+      ]
+    }
+  },
+  "segmentos": [
+    {
+      "id": "saude", "nome": "Salud", "destaque": true,
+      "publico": "Clínicas, centros médicos, laboratorios y empresas de diagnóstico.",
+      "problemas": ["Atención desorganizada", "Citas gestionadas a mano", "Mala comunicación entre departamentos", "Sistemas sin integración", "Solicitudes sin seguimiento"],
+      "solucoes": ["Automatización de la atención y las citas", "Integraciones entre sistemas", "Portales de clientes", "Notificaciones automáticas", "Asistentes internos"],
+      "nota": "Los datos de salud son sensibles. Por eso la LGPD, la ley brasileña de protección de datos, el control de acceso y el registro de cada tratamiento de datos forman parte del proyecto desde la primera etapa."
+    },
+    {
+      "id": "servicos-profissionais", "nome": "Servicios profesionales", "destaque": true,
+      "publico": "Estudios contables, consultoras, oficinas y prestadores de servicios.",
+      "problemas": ["Recepción desordenada de documentos", "Solicitudes por distintos canales", "Tareas repetitivas", "Control en hojas de cálculo", "Falta de seguimiento"],
+      "solucoes": ["Portales de clientes", "Recepción y clasificación de documentos", "Control de solicitudes", "Automatización de tareas", "Notificaciones y control de plazos"],
+      "nota": "Un buen punto de partida suele ser la recepción de documentos: tiene reglas claras y el resultado se ve pronto."
+    },
+    { "id": "comercio", "nome": "Comercio y e-commerce", "publico": "Tiendas, distribuidores y operaciones de comercio electrónico.", "resumo": "Los pedidos manuales y el stock que no coincide dan paso a marketplaces integrados al ERP, stock sincronizado y avisos de entrega." },
+    { "id": "imobiliario", "nome": "Sector inmobiliario", "publico": "Inmobiliarias, administradoras y equipos de agentes.", "resumo": "Los contactos sin respuesta pasan a calificarse, asignarse y seguirse, con visitas agendadas y CRM integrado." },
+    { "id": "industria-logistica", "nome": "Industria y logística", "publico": "Pequeñas industrias, distribuidoras y transportistas.", "resumo": "Los controles manuales y los datos duplicados dan paso a sistemas de operación integrados, movimientos automáticos y paneles de indicadores." }
+  ],
+  "especialidades": {
+    "titulo": ["El problema cambia", "según el sector."],
+    "texto": "Vea qué suele trabarse en cada uno y qué construimos para resolverlo.",
+    "problemas": "Qué suele trabarse",
+    "solucoes": "Qué construimos",
+    "outros": "También atendemos"
+  },
+  "solve": [
+    { "letra": "S", "nome": "Solicitud y descubrimiento", "texto": "Entendemos el negocio, los objetivos, las dificultades y cómo se trabaja hoy.", "entrega": "Una visión común del problema y la recomendación de seguir o no." },
+    { "letra": "O", "nome": "Observación y diagnóstico", "texto": "Mapeamos actividades, responsables, sistemas en uso, cuellos de botella y oportunidades.", "entrega": "El mapa del proceso actual, con los cuellos de botella ordenados por impacto." },
+    { "letra": "L", "nome": "Levantamiento de la solución", "texto": "Definimos arquitectura, integraciones, tecnologías, alcance, costos y criterios de aceptación.", "entrega": "Una propuesta con alcance, costos de terceros detallados y criterios de aceptación." },
+    { "letra": "V", "nome": "Validación e implementación", "texto": "Desarrollamos, integramos y probamos con quienes van a usar la solución, hasta validar los resultados.", "entrega": "La solución en funcionamiento, aprobada según los criterios acordados." },
+    { "letra": "E", "nome": "Evolución y acompañamiento", "texto": "Implantamos, documentamos, monitoreamos y señalamos lo que aún puede mejorar.", "entrega": "Documentación, monitoreo y un plan de mejoras." }
+  ],
+  "metodologia": {
+    "titulo": ["Cinco etapas,", "cinco entregas."],
+    "texto": "El método SOLVE va desde la primera conversación hasta el acompañamiento. Cada etapa termina con algo concreto en sus manos.",
+    "recebe": "Qué recibe usted",
+    "combinados": {
+      "titulo": "Lo que acordamos",
+      "itens": [
+        { "nome": "Qué es gratuito", "texto": "La conversación inicial, breve, para entender el problema." },
+        { "nome": "Qué es pago", "texto": "Los diagnósticos a fondo y las especificaciones técnicas, porque ya son trabajo de ingeniería." },
+        { "nome": "Forma de pago", "texto": "Un anticipo antes del desarrollo y cuotas vinculadas a hitos de entrega." },
+        { "nome": "Cambios de alcance", "texto": "Se presupuestan aparte, antes de cualquier ejecución." },
+        { "nome": "Costos de terceros", "texto": "API, IA, WhatsApp e infraestructura aparecen por separado en la propuesta." }
+      ]
+    }
+  },
+  "demonstracoes": {
+    "titulo": ["Escriba como un cliente.", "Vea el flujo en acción."],
+    "texto": "Esta clasificación lee el mensaje, identifica el asunto y lo deriva al área correcta.",
+    "campo": "Mensaje recibido",
+    "exemplosTitulo": "O use un ejemplo",
+    "exemplos": [
+      "Buenos días, necesito reprogramar mi cita de mañana, es urgente.",
+      "Adjunto la factura de marzo para el cierre.",
+      "Mi pedido aún no llegó, ¿cuál es el plazo de entrega?"
+    ],
+    "botao": "Procesar mensaje",
+    "vazio": "Escriba un mensaje para procesar.",
+    "etapas": ["Recibido", "Clasificado", "Derivado", "Respuesta sugerida"],
+    "recebida": "caracteres leídos",
+    "prioridade": { "alta": "prioridad alta", "normal": "prioridad normal" },
+    "motivo": "Términos encontrados:",
+    "semMotivo": "Ningún término conocido. Una persona hace la clasificación.",
+    "aviso": "Simulación con reglas simples que se ejecuta en su navegador. No se envía ni se guarda nada. En un proyecto real, las áreas, las reglas y los sistemas son los de su empresa.",
+    "regras": [
+      { "assunto": "Citas", "setor": "Recepción", "termos": ["cita", "agendar", "reprogramar", "cancelar", "turno", "consulta", "horario", "examen", "visita"], "resposta": "Recibimos su solicitud de cita. Vamos a confirmar con usted el mejor horario." },
+      { "assunto": "Documento", "setor": "Administración", "termos": ["factura", "adjunto", "adjunta", "documento", "contrato", "comprobante", "recibo", "impuesto"], "resposta": "Recibimos su documento. Le avisaremos cuando esté revisado." },
+      { "assunto": "Pedido y entrega", "setor": "Logística", "termos": ["pedido", "entrega", "plazo", "seguimiento", "envio", "stock", "cambio", "devolucion"], "resposta": "Recibimos su consulta sobre el pedido. En breve le enviaremos el estado de la entrega." },
+      { "assunto": "Propuesta comercial", "setor": "Ventas", "termos": ["presupuesto", "cotizacion", "propuesta", "precio", "comprar", "contratar", "inmueble"], "resposta": "Gracias por su interés. Nuestro equipo comercial se pondrá en contacto con usted." }
+    ],
+    "geral": { "assunto": "No identificado", "setor": "Atención al cliente", "resposta": "Recibimos su mensaje. Una persona del equipo le responderá." },
+    "urgencia": ["urgente", "urgencia", "hoy", "ahora", "inmediato", "atrasado", "detenido"],
+    "proximas": { "titulo": "En preparación", "itens": ["Documento recibido, clasificado y derivado", "Integración entre CRM y sistema interno", "Asistente que consulta documentos de la empresa"] }
+  },
+  "sobre": {
+    "titulo": ["Ingeniería para quien", "necesita que funcione."],
+    "texto": "DSL Engineering Business Solutions es una empresa de ingeniería de software que resuelve problemas de operación.",
+    "historia": {
+      "titulo": "De dónde viene el nombre",
+      "paragrafos": [
+        "DSL viene de De Souza Lima, el apellido del fundador. Es un nombre de familia en la puerta: quien firma el proyecto responde por él.",
+        "La empresa es pequeña por elección. Quien escucha su problema en la primera conversación es quien diseña la arquitectura, desarrolla e implanta. Los especialistas se suman cuando el proyecto lo pide."
+      ]
+    },
+    "principios": {
+      "titulo": "En qué creemos",
+      "itens": [
+        { "nome": "El problema antes que la tecnología", "texto": "La herramienta se elige después de entender el proceso." },
+        { "nome": "IA solo cuando hace falta", "texto": "Si basta con una automatización convencional, eso es lo que propondremos." },
+        { "nome": "Alcance claro", "texto": "Ningún proyecto empieza sin alcance y criterios de aceptación." },
+        { "nome": "Soluciones que duran", "texto": "Entregamos sistemas documentados, integrados y fáciles de mantener." }
+      ]
+    }
+  },
+  "contato": {
+    "titulo": ["Cuéntenos cómo", "funciona hoy."],
+    "texto": "Cuanto más concreto, mejor será la primera conversación. No hace falta usar términos técnicos.",
+    "campos": {
+      "nome": "Su nombre",
+      "contato": "Correo o teléfono",
+      "empresa": "Empresa",
+      "segmento": "Sector",
+      "outro": "Otro",
+      "escolha": "Seleccione",
+      "problema": "¿Qué problema quiere resolver?",
+      "processo": "¿Cómo funciona el proceso hoy?",
+      "sistemas": "¿Qué sistemas intervienen?",
+      "resultado": "¿Qué resultado espera?"
+    },
+    "ajuda": { "sistemas": "Por ejemplo: ERP, CRM, hojas de cálculo, WhatsApp." },
+    "opcional": "opcional",
+    "privacidade": "Usaremos estos datos solo para responder a su solicitud. El envío pasa por Web3Forms, un servicio que reenvía el mensaje a nuestro correo. Puede pedir su eliminación en cualquier momento por WhatsApp. No envíe datos de pacientes ni otros datos sensibles de terceros.",
+    "enviar": "Enviar solicitud",
+    "enviando": "Enviando",
+    "sucesso": "Solicitud enviada. Responderemos al contacto que usted indicó.",
+    "erro": "No se pudo enviar. Sus respuestas siguen aquí. Inténtelo de nuevo o escríbanos por WhatsApp.",
+    "teste": "Sitio en construcción: este formulario todavía no envía mensajes. Por ahora, use WhatsApp.",
+    "assunto": "Pedido de diagnóstico (site em espanhol)",
+    "whatsapp": { "botao": "Conversar por WhatsApp", "novaAba": "se abre en una pestaña nueva", "mensagem": "¡Hola! Los encontré por el sitio de DSL y quiero hablar sobre un problema de mi operación." }
+  },
+  "erro404": { "titulo": "Esta página no existe.", "texto": "La dirección puede haber cambiado. Vuelva al inicio para encontrar lo que busca.", "voltar": "Ir al inicio" }
+}

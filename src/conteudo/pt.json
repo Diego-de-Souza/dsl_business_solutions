@@ -6,7 +6,7 @@
     "pular": "Pular para o conteúdo",
     "menu": "Menu",
     "navegacao": "Principal",
-    "idiomas": "Idiomas",
+    "idiomas": "Idioma",
     "pausar": "Pausar movimento",
     "retomar": "Retomar movimento",
     "chamada": "Solicitar diagnóstico tecnológico",
@@ -197,7 +197,7 @@
     "erro": "Não foi possível enviar. Suas respostas continuam aqui. Tente de novo ou fale pelo WhatsApp.",
     "teste": "Site em montagem: o envio deste formulário ainda não está ligado. Use o WhatsApp por enquanto.",
     "assunto": "Pedido de diagnóstico",
-    "whatsapp": { "botao": "Conversar no WhatsApp", "mensagem": "Olá! Vim pelo site da DSL e quero falar sobre um problema da minha operação." }
+    "whatsapp": { "botao": "Conversar no WhatsApp", "novaAba": "abre em nova aba", "mensagem": "Olá! Vim pelo site da DSL e quero falar sobre um problema da minha operação." }
   },
   "erro404": { "titulo": "Esta página não existe.", "texto": "O endereço pode ter mudado. Volte ao início para encontrar o que procura.", "voltar": "Ir para o início" }
 }

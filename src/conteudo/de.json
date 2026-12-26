@@ -1,0 +1,203 @@
+{
+  "idioma": { "codigo": "de", "nome": "Deutsch" },
+  "marca": "DSL Engineering Business Solutions",
+  "assinatura": "Technologie, die Abläufe verändert.",
+  "interface": {
+    "pular": "Zum Inhalt springen",
+    "menu": "Menü",
+    "navegacao": "Hauptnavigation",
+    "idiomas": "Sprache",
+    "pausar": "Bewegung anhalten",
+    "retomar": "Bewegung fortsetzen",
+    "chamada": "Technologie-Analyse anfragen",
+    "chamadaCurta": "Analyse anfragen",
+    "rodape": "Softwareentwicklung und Lösungen für Unternehmen."
+  },
+  "paginas": {
+    "inicio": { "slug": "", "menu": "Startseite", "titulo": "DSL Engineering Business Solutions: Technologie, die Abläufe verändert", "descricao": "Prozessautomatisierung, angewandte künstliche Intelligenz und Softwareentwicklung für Unternehmen, die mit weniger Handarbeit auskommen wollen." },
+    "solucoes": { "slug": "loesungen", "menu": "Lösungen", "titulo": "Lösungen", "descricao": "Prozessautomatisierung, künstliche Intelligenz für Unternehmen sowie Softwareentwicklung und Integration." },
+    "especialidades": { "slug": "branchen", "menu": "Branchen", "titulo": "Branchen", "descricao": "Probleme und Lösungen für Gesundheitswesen, Dienstleister, Handel, Immobilien sowie Industrie und Logistik." },
+    "demonstracoes": { "slug": "demos", "menu": "Demos", "titulo": "Demos", "descricao": "Testen Sie eine automatische Vorsortierung von Anfragen direkt im Browser." },
+    "metodologia": { "slug": "methode", "menu": "Methode", "titulo": "Die SOLVE-Methode", "descricao": "Die fünf Phasen eines DSL-Projekts, vom ersten Gespräch bis zur laufenden Betreuung." },
+    "sobre": { "slug": "ueber-uns", "menu": "Über uns", "titulo": "Über uns", "descricao": "Wer DSL ist, woher der Name kommt und welche Grundsätze jedes Projekt leiten." },
+    "contato": { "slug": "kontakt", "menu": "Kontakt", "titulo": "Technologie-Analyse anfragen", "descricao": "Erzählen Sie uns, wie Ihre Abläufe heute aussehen und was sich ändern soll." }
+  },
+  "inicio": {
+    "titulo": ["Technologie,", "die Abläufe", "verändert."],
+    "texto": "DSL versteht, wie Ihr Unternehmen arbeitet, findet, was es bremst, und baut die Lösung: Automatisierung, künstliche Intelligenz und individuelle Software.",
+    "secundaria": "Demo ansehen",
+    "problemas": {
+      "titulo": ["Wenn Systeme nicht miteinander reden,", "springen Menschen ein."],
+      "itens": [
+        { "hoje": "Dieselben Daten werden in zwei Systeme eingetippt.", "depois": "ERP, CRM und interne Systeme tauschen die Informationen selbst aus." },
+        { "hoje": "Bestellungen kommen per E-Mail, Telefon und WhatsApp.", "depois": "Jede Anfrage landet in einem einzigen Ablauf, mit Zuständigkeit und Frist." },
+        { "hoje": "Der Überblick steckt in einer Tabelle.", "depois": "Ein Dashboard zeigt, was stockt und bei wem es liegt." },
+        { "hoje": "Dokumente warten, bis jemand sie öffnet und sortiert.", "depois": "Jedes Dokument wird beim Eingang gelesen, eingeordnet und weitergeleitet." }
+      ]
+    },
+    "servicos": { "titulo": "Drei Bereiche, ein System.", "ver": "Bereich ansehen" },
+    "metodo": { "titulo": ["Jedes Projekt folgt", "fünf Phasen."], "ver": "Zur Methode" },
+    "segmentos": { "titulo": ["In jeder Branche hakt es", "an einer anderen Stelle."], "texto": "Wählen Sie Ihre Branche und sehen Sie, welche Probleme wir dort lösen." },
+    "final": { "titulo": ["Wo hakt es heute", "in Ihrem Betrieb?"], "texto": "Das erste Gespräch ist kurz und kostenlos. Sie schildern das Problem, und wir sagen Ihnen, ob sich eine Analyse lohnt." }
+  },
+  "servicos": [
+    {
+      "id": "automacao",
+      "nome": "Prozess\u00adautomatisierung",
+      "resumo": "Wir verbinden Systeme und Abteilungen, damit wiederkehrende Aufgaben und Doppelarbeit entfallen. Das ist unsere Hauptleistung.",
+      "quando": "Sinnvoll, wenn Ihr Team täglich Daten kopiert, Antworten hinterherläuft und Tabellen prüft.",
+      "itens": ["Verwaltungsprozesse", "Integration von ERP, CRM und internen Systemen", "Wiederkehrende Aufgaben", "Abteilungsübergreifende Prozesssteuerung", "Automatische Benachrichtigungen und Ereignisse", "Verarbeitung und Einordnung von Dokumenten", "Integration von Plattformen und APIs"]
+    },
+    {
+      "id": "inteligencia-artificial",
+      "nome": "Angewandte künstliche Intelligenz",
+      "resumo": "Wir setzen KI dort ein, wo sie einen messbaren Nutzen bringt. Wenn eine einfache Regel genügt, nehmen wir die Regel.",
+      "quando": "Sinnvoll, wenn Informationen als freier Text, Dokumente oder Gespräche eingehen und feste Regeln nicht ausreichen.",
+      "itens": ["Intelligente Agenten", "Automatisierter Kundenservice", "Interne Assistenten", "Kundenservice über WhatsApp", "Auslesen und Einordnen von Dokumenten", "Integration von Sprachmodellen", "Suche in Dokumenten und internen Datenbanken"]
+    },
+    {
+      "id": "engenharia",
+      "nome": "Software\u00adentwicklung und Integration",
+      "resumo": "Wir entwickeln, was es nicht fertig zu kaufen gibt, und verbinden, was nie füreinander gedacht war.",
+      "quando": "Sinnvoll, wenn das heutige System Ihr Geschäft einschränkt oder kein Produkt am Markt zum Prozess passt.",
+      "itens": ["Individuelle Systeme", "APIs und Microservices", "Unternehmensportale", "Modernisierung von Anwendungen", "Anbindung von Altsystemen", "Verwaltungsoberflächen", "Interne Plattformen"]
+    }
+  ],
+  "solucoes": {
+    "titulo": ["Erst das Problem.", "Dann die Technologie."],
+    "texto": "Wir arbeiten in drei Bereichen, die wir je nach Bedarf Ihres Betriebs kombinieren.",
+    "inclui": "Was wir tun",
+    "principios": {
+      "titulo": "Was zu jedem Projekt gehört",
+      "itens": [
+        { "nome": "Sicherheit von Anfang an", "texto": "Zugriffskontrolle und Datenschutz gehören zur Architektur, noch vor der ersten Zeile Code." },
+        { "nome": "Dokumentierte Integrationen", "texto": "Sie erhalten die technische Dokumentation dessen, was gebaut wurde." },
+        { "nome": "Monitoring", "texto": "Sie sehen, was gelaufen ist, was fehlgeschlagen ist und warum." },
+        { "nome": "Die passende Größe", "texto": "Die Architektur richtet sich nach Ihrem Budget und der Komplexität Ihres Falls." }
+      ]
+    }
+  },
+  "segmentos": [
+    {
+      "id": "saude", "nome": "Gesundheitswesen", "destaque": true,
+      "publico": "Praxen, medizinische Zentren, Labore und Diagnostikunternehmen.",
+      "problemas": ["Unorganisierter Patientenservice", "Manuelle Terminvergabe", "Schlechte Abstimmung zwischen Abteilungen", "Systeme ohne Integration", "Anfragen, die niemand nachverfolgt"],
+      "solucoes": ["Automatisierung von Service und Terminen", "Integration von Systemen", "Kundenportale", "Automatische Benachrichtigungen", "Interne Assistenten"],
+      "nota": "Gesundheitsdaten sind sensibel. Deshalb gehören das brasilianische Datenschutzgesetz LGPD, die Zugriffskontrolle und die Protokollierung jeder Datenverarbeitung ab der ersten Phase zum Projekt."
+    },
+    {
+      "id": "servicos-profissionais", "nome": "Dienstleister", "destaque": true,
+      "publico": "Steuerbüros, Beratungen, Kanzleien und andere Dienstleister.",
+      "problemas": ["Ungeordneter Dokumenteneingang", "Anfragen über verschiedene Kanäle", "Wiederkehrende Aufgaben", "Kontrolle über Tabellen", "Fehlende Nachverfolgung"],
+      "solucoes": ["Kundenportale", "Eingang und Einordnung von Dokumenten", "Verwaltung von Anfragen", "Automatisierung von Aufgaben", "Benachrichtigungen und Fristenkontrolle"],
+      "nota": "Ein guter Einstieg ist oft der Dokumenteneingang: Die Regeln sind klar, und das Ergebnis zeigt sich schnell."
+    },
+    { "id": "comercio", "nome": "Handel und E-Commerce", "publico": "Geschäfte, Großhändler und Onlinehändler.", "resumo": "Statt manueller Bestellungen und abweichender Bestände: Marktplätze mit ERP-Anbindung, synchronisierte Lager und Liefermeldungen." },
+    { "id": "imobiliario", "nome": "Immobilien", "publico": "Immobilienbüros, Hausverwaltungen und Maklerteams.", "resumo": "Unbeantwortete Kontakte werden qualifiziert, verteilt und nachverfolgt, mit geplanten Besichtigungen und integriertem CRM." },
+    { "id": "industria-logistica", "nome": "Industrie und Logistik", "publico": "Kleine Industriebetriebe, Großhändler und Speditionen.", "resumo": "Statt manueller Kontrollen und doppelter Daten: vernetzte betriebliche Systeme, automatische Lagerbewegungen und Dashboards mit Kennzahlen." }
+  ],
+  "especialidades": {
+    "titulo": ["Jede Branche hat", "ihr eigenes Problem."],
+    "texto": "Sehen Sie, wo es üblicherweise hakt und was wir dagegen bauen.",
+    "problemas": "Wo es meistens hakt",
+    "solucoes": "Was wir bauen",
+    "outros": "Weitere Branchen"
+  },
+  "solve": [
+    { "letra": "S", "nome": "Sondierung und Anforderungen", "texto": "Wir verstehen das Geschäft, die Ziele, die Schwierigkeiten und die heutige Arbeitsweise.", "entrega": "Ein gemeinsames Bild des Problems und eine Empfehlung, ob es weitergehen soll." },
+    { "letra": "O", "nome": "Operative Analyse", "texto": "Wir erfassen Tätigkeiten, Zuständigkeiten, genutzte Systeme, Engpässe und Chancen.", "entrega": "Eine Übersicht des heutigen Prozesses, mit Engpässen nach Auswirkung sortiert." },
+    { "letra": "L", "nome": "Lösungsentwurf", "texto": "Wir legen Architektur, Integrationen, Technologien, Umfang, Kosten und Abnahmekriterien fest.", "entrega": "Ein Angebot mit Umfang, einzeln ausgewiesenen Fremdkosten und Abnahmekriterien." },
+    { "letra": "V", "nome": "Validierung und Umsetzung", "texto": "Wir entwickeln, integrieren und testen mit den künftigen Nutzern, bis die Ergebnisse stimmen.", "entrega": "Die laufende Lösung, abgenommen nach den vereinbarten Kriterien." },
+    { "letra": "E", "nome": "Entwicklung und Betreuung", "texto": "Wir führen ein, dokumentieren, überwachen und zeigen, was noch besser werden kann.", "entrega": "Dokumentation, Monitoring und ein Verbesserungsplan." }
+  ],
+  "metodologia": {
+    "titulo": ["Fünf Phasen,", "fünf Ergebnisse."],
+    "texto": "Die SOLVE-Methode reicht vom ersten Gespräch bis zur laufenden Betreuung. Am Ende jeder Phase halten Sie etwas Konkretes in der Hand.",
+    "recebe": "Was Sie erhalten",
+    "combinados": {
+      "titulo": "Was wir vereinbaren",
+      "itens": [
+        { "nome": "Was kostenlos ist", "texto": "Das kurze Erstgespräch, um das Problem zu verstehen." },
+        { "nome": "Was kostenpflichtig ist", "texto": "Vertiefte Analysen und technische Spezifikationen, denn sie sind bereits Ingenieurarbeit." },
+        { "nome": "Zahlung", "texto": "Eine Anzahlung vor der Entwicklung und Raten, die an Liefermeilensteine gebunden sind." },
+        { "nome": "Änderungen am Umfang", "texto": "Sie werden separat angeboten, bevor wir sie umsetzen." },
+        { "nome": "Fremdkosten", "texto": "APIs, KI, WhatsApp und Infrastruktur sind im Angebot getrennt aufgeführt." }
+      ]
+    }
+  },
+  "demonstracoes": {
+    "titulo": ["Schreiben Sie wie ein Kunde.", "Sehen Sie dem Ablauf zu."],
+    "texto": "Diese Vorsortierung liest die Nachricht, erkennt das Thema und leitet sie an die richtige Abteilung weiter.",
+    "campo": "Eingegangene Nachricht",
+    "exemplosTitulo": "Oder ein Beispiel verwenden",
+    "exemplos": [
+      "Guten Morgen, ich muss meinen Termin morgen verschieben, es ist dringend.",
+      "Im Anhang finden Sie die Rechnung vom März für den Abschluss.",
+      "Meine Bestellung ist noch nicht da. Wann kommt die Lieferung?"
+    ],
+    "botao": "Nachricht verarbeiten",
+    "vazio": "Schreiben Sie eine Nachricht, um sie zu verarbeiten.",
+    "etapas": ["Eingegangen", "Eingeordnet", "Weitergeleitet", "Antwortvorschlag"],
+    "recebida": "Zeichen gelesen",
+    "prioridade": { "alta": "hohe Priorität", "normal": "normale Priorität" },
+    "motivo": "Gefundene Begriffe:",
+    "semMotivo": "Kein bekannter Begriff. Ein Mensch übernimmt die Sortierung.",
+    "aviso": "Eine Simulation mit einfachen Regeln, die in Ihrem Browser läuft. Es wird nichts gesendet oder gespeichert. In einem echten Projekt gelten die Abteilungen, Regeln und Systeme Ihres Unternehmens.",
+    "regras": [
+      { "assunto": "Termin", "setor": "Empfang", "termos": ["termin", "termine", "verschieben", "absagen", "vereinbaren", "uhrzeit", "untersuchung", "besichtigung"], "resposta": "Wir haben Ihre Terminanfrage erhalten und stimmen den besten Zeitpunkt mit Ihnen ab." },
+      { "assunto": "Dokument", "setor": "Verwaltung", "termos": ["rechnung", "rechnungen", "anhang", "dokument", "dokumente", "vertrag", "beleg", "belege", "quittung", "steuer"], "resposta": "Wir haben Ihr Dokument erhalten und melden uns, sobald es geprüft ist." },
+      { "assunto": "Bestellung und Lieferung", "setor": "Logistik", "termos": ["bestellung", "bestellungen", "lieferung", "lieferzeit", "sendung", "versand", "lager", "umtausch", "retoure"], "resposta": "Wir haben Ihre Frage zur Bestellung erhalten. In Kürze senden wir Ihnen den Lieferstatus." },
+      { "assunto": "Angebotsanfrage", "setor": "Vertrieb", "termos": ["angebot", "angebote", "kostenvoranschlag", "preis", "preise", "kaufen", "beauftragen", "immobilie"], "resposta": "Vielen Dank für Ihr Interesse. Unser Vertrieb meldet sich bei Ihnen." }
+    ],
+    "geral": { "assunto": "Nicht erkannt", "setor": "Kundenservice", "resposta": "Wir haben Ihre Nachricht erhalten. Jemand aus dem Team wird antworten." },
+    "urgencia": ["dringend", "eilig", "heute", "jetzt", "sofort", "verspatet", "uberfallig"],
+    "proximas": { "titulo": "In Vorbereitung", "itens": ["Dokument empfangen, eingeordnet und weitergeleitet", "Integration von CRM und internem System", "Assistent, der Unternehmensdokumente durchsucht"] }
+  },
+  "sobre": {
+    "titulo": ["Technik für alle,", "bei denen es laufen muss."],
+    "texto": "DSL Engineering Business Solutions ist ein Softwareunternehmen, das Probleme im Betriebsablauf löst.",
+    "historia": {
+      "titulo": "Woher der Name kommt",
+      "paragrafos": [
+        "DSL steht für De Souza Lima, den Nachnamen des Gründers. Es ist ein Familienname an der Tür: Wer das Projekt unterschreibt, steht dafür ein.",
+        "Das Unternehmen ist bewusst klein. Wer Ihr Problem im ersten Gespräch hört, entwirft auch die Architektur, entwickelt und führt ein. Fachleute kommen dazu, wenn das Projekt es verlangt."
+      ]
+    },
+    "principios": {
+      "titulo": "Woran wir glauben",
+      "itens": [
+        { "nome": "Das Problem vor der Technologie", "texto": "Das Werkzeug wird gewählt, wenn der Prozess verstanden ist." },
+        { "nome": "KI nur, wenn nötig", "texto": "Wenn eine herkömmliche Automatisierung genügt, schlagen wir genau die vor." },
+        { "nome": "Klarer Umfang", "texto": "Kein Projekt beginnt ohne Umfang und Abnahmekriterien." },
+        { "nome": "Lösungen, die bleiben", "texto": "Wir liefern dokumentierte, integrierte und wartbare Systeme." }
+      ]
+    }
+  },
+  "contato": {
+    "titulo": ["Erzählen Sie uns,", "wie es heute läuft."],
+    "texto": "Je konkreter, desto besser das erste Gespräch. Fachbegriffe sind nicht nötig.",
+    "campos": {
+      "nome": "Ihr Name",
+      "contato": "E-Mail oder Telefon",
+      "empresa": "Unternehmen",
+      "segmento": "Branche",
+      "outro": "Andere",
+      "escolha": "Bitte wählen",
+      "problema": "Welches Problem möchten Sie lösen?",
+      "processo": "Wie läuft der Prozess heute ab?",
+      "sistemas": "Welche Systeme sind beteiligt?",
+      "resultado": "Welches Ergebnis erwarten Sie?"
+    },
+    "ajuda": { "sistemas": "Zum Beispiel: ERP, CRM, Tabellen, WhatsApp." },
+    "opcional": "optional",
+    "privacidade": "Wir verwenden diese Daten nur, um Ihre Anfrage zu beantworten. Der Versand läuft über Web3Forms, einen Dienst, der die Nachricht an unsere E-Mail weiterleitet. Sie können die Löschung jederzeit über WhatsApp verlangen. Senden Sie keine Patientendaten oder andere sensible Daten Dritter.",
+    "enviar": "Anfrage senden",
+    "enviando": "Wird gesendet",
+    "sucesso": "Anfrage gesendet. Wir antworten über den angegebenen Kontakt.",
+    "erro": "Das Senden hat nicht geklappt. Ihre Antworten sind noch da. Versuchen Sie es erneut oder schreiben Sie uns über WhatsApp.",
+    "teste": "Website im Aufbau: Dieses Formular sendet noch nicht. Bitte nutzen Sie vorerst WhatsApp.",
+    "assunto": "Pedido de diagnóstico (site em alemão)",
+    "whatsapp": { "botao": "Über WhatsApp schreiben", "novaAba": "öffnet in neuem Tab", "mensagem": "Hallo! Ich komme über die Website von DSL und möchte über ein Problem in unseren Abläufen sprechen." }
+  },
+  "erro404": { "titulo": "Diese Seite gibt es nicht.", "texto": "Die Adresse hat sich vielleicht geändert. Auf der Startseite finden Sie, was Sie suchen.", "voltar": "Zur Startseite" }
+}

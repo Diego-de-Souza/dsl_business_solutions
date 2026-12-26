@@ -69,13 +69,19 @@ html:not(.com-nexo) canvas { visibility: hidden; }
   position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 24px;
   height: var(--cabecalho); padding: 0 var(--margem) 0 calc(var(--margem) - 8px); background: var(--grafite);
 }
+.logo { margin-right: auto; }
 .logo img { height: 58px; width: auto; }
 .menu summary { padding: 12px 0; cursor: pointer; font-weight: 500; }
 .menu nav a { text-decoration: none; }
 .menu nav a[aria-current]:not(.botao) { text-decoration: underline; text-decoration-color: var(--verde); text-decoration-thickness: 2px; text-underline-offset: .5em; }
-.idiomas { display: flex; gap: 12px; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.idiomas { position: relative; }
+.idiomas summary { padding: 12px 0; cursor: pointer; font-weight: 500; white-space: nowrap; }
+.idiomas nav { position: absolute; right: 0; top: calc(100% + 4px); display: grid; min-width: 180px; padding: 8px 0; background: var(--grafite); border: 1px solid var(--linha); border-radius: 4px; }
+.idiomas a { padding: 11px 20px; text-decoration: none; }
+.idiomas a:hover { background: var(--petroleo); }
+.idiomas a[aria-current] { color: var(--verde-claro); font-weight: 600; }
 @media (max-width: 1079px) {
-  .logo { margin-right: auto; }
   .menu nav { position: absolute; inset: var(--cabecalho) 0 auto; display: grid; gap: 4px; padding: 12px var(--margem) 32px; background: var(--grafite); border-bottom: 1px solid var(--linha); max-height: calc(100dvh - var(--cabecalho)); overflow: auto; }
   .menu nav a:not(.botao) { padding: 12px 0; font-size: 1.375rem; }
   .menu .botao { margin-top: 16px; text-align: center; }
@@ -249,14 +255,17 @@ label small { font-weight: 400; }
 @media (min-width: 900px) { .demo { grid-template-columns: 1fr 1fr; } .demo .nota { grid-column: 1 / -1; } }
 
 /* Rodapé e pausa */
-.rodape { position: relative; display: grid; gap: 32px 64px; padding: 64px var(--margem) 40px; background: var(--grafite); color: var(--suave); }
+.rodape { position: relative; display: grid; gap: 32px 64px; padding: 64px var(--margem) 100px; background: var(--grafite); color: var(--suave); }
 .rodape img { margin-left: -12px; max-width: 100%; height: auto; }
 .rodape nav { display: flex; flex-wrap: wrap; gap: 4px 28px; }
 .rodape nav a, .rodape address a { padding: 8px 0; text-decoration: none; font-style: normal; }
 .rodape a:hover { color: var(--nevoa); text-decoration: underline; text-underline-offset: .35em; }
 .rodape address { display: flex; gap: 28px; }
 @media (min-width: 900px) { .rodape { grid-template-columns: 1fr auto; align-items: center; } .rodape .direitos { grid-column: 1 / -1; } }
-.pausa { position: fixed; right: 16px; bottom: 16px; z-index: 15; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--aco); border-radius: 50%; background: var(--grafite); color: var(--nevoa); cursor: pointer; }
+.zap { position: fixed; right: 20px; bottom: 20px; z-index: 15; width: 60px; height: 60px; display: grid; place-items: center; border-radius: 50%; background: #128c7e; color: #fff; box-shadow: 0 0 0 2px var(--nevoa), 0 6px 20px rgb(16 28 42 / .35); transition: background var(--rapido); }
+.zap:hover { background: #0e7065; }
+.zap:focus-visible { outline: 3px solid var(--grafite); outline-offset: 4px; box-shadow: 0 0 0 4px var(--nevoa), 0 0 0 10px var(--nevoa); }
+.pausa { position: fixed; left: 16px; bottom: 16px; z-index: 15; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--aco); border-radius: 50%; background: var(--grafite); color: var(--nevoa); cursor: pointer; }
 .pausa[hidden], .ico-toca, .pausado .ico-pausa { display: none; }
 .pausado .ico-toca { display: inline; }
 .pausa path { fill: currentColor; }

@@ -11,7 +11,7 @@ const zap = whatsapp(lang);
 <section class="topo" data-cena="topo">
   <Titulo como="h1" linhas={c.titulo} />
   <p class="lide">{c.texto}</p>
-  {zap && <a class="botao contorno" href={zap}>{c.whatsapp.botao}</a>}
+  {zap && <a class="botao contorno" href={zap} target="_blank" rel="noopener">{c.whatsapp.botao}<span class="oculto"> ({c.whatsapp.novaAba})</span></a>}
 </section>
 <section class="folha bloco">
   {!chave && <p class="nota">{c.teste}</p>}

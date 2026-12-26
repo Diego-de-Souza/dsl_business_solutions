@@ -24,8 +24,8 @@ Se trocar de serviço de formulário, mude `formulario.url` e também o endereç
 
 ## Onde mexer
 
-- Textos: `src/conteudo/pt.json`. Nenhum texto fica no código.
-- Novo idioma: copie `pt.json` para `en.json`, `de.json` ou `es.json` e traduza, mantendo `id` e os nomes dos campos. As páginas `/en/` e o seletor de idioma aparecem sozinhos.
+- Textos: `src/conteudo/`, um arquivo por idioma. Nenhum texto fica no código.
+- Idiomas: `pt.json`, `en.json`, `de.json` e `es.json`, na mesma pasta. Ao mudar um texto em português, mude também nos outros três; `npm test` acusa se faltar algum campo.
 - Cores, fontes e tamanhos: início de `src/estilos/global.css`.
 - Animação do símbolo: `src/scripts/nexo.js`. Cada seção com `data-cena` aponta para uma pose em `cenas`.
 

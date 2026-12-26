@@ -35,7 +35,7 @@ const cenas = {
   final: { x: 0.76, y: 0.52, esc: 0.29, tom: 1, traco: 3 },
 };
 const estreito = {
-  abertura: { x: 0.76, y: 0.25, esc: 0.29 },
+  abertura: { x: 0.8, y: 0.23, esc: 0.27 },
   topo: { x: 0.85, y: 0.3, esc: 0.36, alfa: 0.45 },
   solto: { x: 0.7, y: 0.4, esc: 0.5, alfa: 0.22 },
   servico0: { x: 0.78, y: 0.3, esc: 0.42, alfa: 0.35 },
@@ -204,3 +204,13 @@ if (reduzido) {
   });
   requestAnimationFrame((t) => { antes = t; quadro(t); });
 }
+
+// Menus do cabeçalho fecham com Esc ou clique fora.
+const fecharMenus = (menos) => document.querySelectorAll('.cabecalho details[open]').forEach((d) => { if (!menos || !d.contains(menos)) d.open = false; });
+addEventListener('click', (e) => fecharMenus(e.target));
+addEventListener('keydown', (e) => {
+  const aberto = document.querySelector('.cabecalho details[open]');
+  if (e.key !== 'Escape' || !aberto) return;
+  fecharMenus();
+  aberto.querySelector('summary').focus();
+});
